@@ -15,7 +15,7 @@ get_header();
             <p class="section__eyebrow">Fale Conosco</p>
             <h1 class="page-hero__title">Contato</h1>
             <p class="page-hero__subtitle">
-                Entre em contato com nossa equipe. Respondemos em até 24 horas úteis.
+                Entre em contato com nossa equipe.
             </p>
         </div>
     </div>
