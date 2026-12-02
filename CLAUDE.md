@@ -76,6 +76,5 @@ wp-alianca-engenharia/
 
 ## Integrações
 
-- **WhatsApp**: CTA principal para agendamento de consultas (`ALIANCA_WHATSAPP_URL`)
 - **LinkedIn**: botão no hero linkando para a empresa
-- Contato via formulário na `page-contato.php`
+- Contato: a `page-contato.php` mostra só os dois escritórios (endereço e telefone). O botão de WhatsApp e o formulário (Contact Form 7) foram retirados em 02/12/2026: o número de WhatsApp deixou de funcionar.
